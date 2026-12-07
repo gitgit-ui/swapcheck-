@@ -1,0 +1,241 @@
+{
+  "coins": [
+    {
+      "id": "dogwifcoin",
+      "name": "dogwifhat",
+      "api_symbol": "dogwifcoin",
+      "symbol": "WIF",
+      "market_cap_rank": 189,
+      "thumb": "https://coin-images.coingecko.com/coins/images/33566/thumb/dogwifhat.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg"
+    },
+    {
+      "id": "catwifhat-2",
+      "name": "catwifhat",
+      "api_symbol": "catwifhat-2",
+      "symbol": "$CWIF",
+      "market_cap_rank": 1055,
+      "thumb": "https://coin-images.coingecko.com/coins/images/35267/thumb/download_%283%29.png",
+      "large": "https://coin-images.coingecko.com/coins/images/35267/large/download_%283%29.png"
+    },
+    {
+      "id": "dogwifjob",
+      "name": "DogWifJob",
+      "api_symbol": "dogwifjob",
+      "symbol": "JOB",
+      "market_cap_rank": 1512,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102179816/thumb/dogwifjob.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/102179816/large/dogwifjob.jpg"
+    },
+    {
+      "id": "cat-wif-hood",
+      "name": "cat wif hood",
+      "api_symbol": "cat-wif-hood",
+      "symbol": "HOODCAT",
+      "market_cap_rank": 2704,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102179368/thumb/1MCXCLxo_400x400.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/102179368/large/1MCXCLxo_400x400.jpg"
+    },
+    {
+      "id": "catwifmask",
+      "name": "catwifmask",
+      "api_symbol": "catwifmask",
+      "symbol": "MASK",
+      "market_cap_rank": 2784,
+      "thumb": "https://coin-images.coingecko.com/coins/images/66179/thumb/1000094640.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/66179/large/1000094640.jpg"
+    },
+    {
+      "id": "world-is-flat",
+      "name": "World is Flat",
+      "api_symbol": "world-is-flat",
+      "symbol": "WIF",
+      "market_cap_rank": 3275,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102175446/thumb/our_logo_200.png",
+      "large": "https://coin-images.coingecko.com/coins/images/102175446/large/our_logo_200.png"
+    },
+    {
+      "id": "cat-wif-sword-2",
+      "name": "cat wif sword",
+      "api_symbol": "cat-wif-sword-2",
+      "symbol": "SWORDCAT",
+      "market_cap_rank": 3442,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102178914/thumb/465867mc59y7ppfmmuqe2nzqnx61.",
+      "large": "https://coin-images.coingecko.com/coins/images/102178914/large/465867mc59y7ppfmmuqe2nzqnx61."
+    },
+    {
+      "id": "dog-wif-nuchucks",
+      "name": "Dog Wif Nunchucks",
+      "api_symbol": "dog-wif-nuchucks",
+      "symbol": "NINJA",
+      "market_cap_rank": 3741,
+      "thumb": "https://coin-images.coingecko.com/coins/images/33761/thumb/NinjaLogoResized.png",
+      "large": "https://coin-images.coingecko.com/coins/images/33761/large/NinjaLogoResized.png"
+    },
+    {
+      "id": "milady-wif-hat",
+      "name": "Milady Wif Hat",
+      "api_symbol": "milady-wif-hat",
+      "symbol": "LADYF",
+      "market_cap_rank": 3926,
+      "thumb": "https://coin-images.coingecko.com/coins/images/36993/thumb/avt.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/36993/large/avt.jpg"
+    },
+    {
+      "id": "taowifhood",
+      "name": "TaoWifHood",
+      "api_symbol": "taowifhood",
+      "symbol": "TWIF",
+      "market_cap_rank": 4003,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102179940/thumb/coingecko_pfp.png",
+      "large": "https://coin-images.coingecko.com/coins/images/102179940/large/coingecko_pfp.png"
+    },
+    {
+      "id": "wifi",
+      "name": "WiFi Map",
+      "api_symbol": "wifi",
+      "symbol": "WIFI",
+      "market_cap_rank": 4240,
+      "thumb": "https://coin-images.coingecko.com/coins/images/29533/thumb/IMG_4643.png",
+      "large": "https://coin-images.coingecko.com/coins/images/29533/large/IMG_4643.png"
+    },
+    {
+      "id": "shibwifhatcoin",
+      "name": "Shibwifhatcoin",
+      "api_symbol": "shibwifhatcoin",
+      "symbol": "SHIB",
+      "market_cap_rank": 4489,
+      "thumb": "https://coin-images.coingecko.com/coins/images/35115/thumb/IMG_20240206_134805_970.png",
+      "large": "https://coin-images.coingecko.com/coins/images/35115/large/IMG_20240206_134805_970.png"
+    },
+    {
+      "id": "swiftcash",
+      "name": "SwiftCash",
+      "api_symbol": "swiftcash",
+      "symbol": "SWIFT",
+      "market_cap_rank": 4833,
+      "thumb": "https://coin-images.coingecko.com/coins/images/7030/thumb/swiftcash.png",
+      "large": "https://coin-images.coingecko.com/coins/images/7030/large/swiftcash.png"
+    },
+    {
+      "id": "kitten-wif-hat",
+      "name": "Kitten Wif Hat",
+      "api_symbol": "kitten-wif-hat",
+      "symbol": "KWIF",
+      "market_cap_rank": 4851,
+      "thumb": "https://coin-images.coingecko.com/coins/images/51031/thumb/logoCG.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/51031/large/logoCG.jpg"
+    },
+    {
+      "id": "gameswift",
+      "name": "GameSwift",
+      "api_symbol": "gameswift",
+      "symbol": "GSWIFT",
+      "market_cap_rank": 5321,
+      "thumb": "https://coin-images.coingecko.com/coins/images/30949/thumb/GameSwift_Token.png",
+      "large": "https://coin-images.coingecko.com/coins/images/30949/large/GameSwift_Token.png"
+    },
+    {
+      "id": "wifejak",
+      "name": "Wifejak",
+      "api_symbol": "wifejak",
+      "symbol": "WIFE",
+      "market_cap_rank": 5347,
+      "thumb": "https://coin-images.coingecko.com/coins/images/37066/thumb/wifejakcoversquaregecko.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/37066/large/wifejakcoversquaregecko.jpg"
+    },
+    {
+      "id": "robinwifhat",
+      "name": "RobinWifHat",
+      "api_symbol": "robinwifhat",
+      "symbol": "WIF",
+      "market_cap_rank": 5597,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102174351/thumb/roh_400x400.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/102174351/large/roh_400x400.jpg"
+    },
+    {
+      "id": "wifedoge",
+      "name": "Wifedoge",
+      "api_symbol": "wifedoge",
+      "symbol": "WIFEDOGE",
+      "market_cap_rank": 5626,
+      "thumb": "https://coin-images.coingecko.com/coins/images/17346/thumb/w_doge_logo200.png",
+      "large": "https://coin-images.coingecko.com/coins/images/17346/large/w_doge_logo200.png"
+    },
+    {
+      "id": "dogwifhat-eth",
+      "name": "dogwifhat Eth",
+      "api_symbol": "dogwifhat-eth",
+      "symbol": "DOGWIFHAT",
+      "market_cap_rank": 5819,
+      "thumb": "https://coin-images.coingecko.com/coins/images/35029/thumb/dogwifhat_Eth.png",
+      "large": "https://coin-images.coingecko.com/coins/images/35029/large/dogwifhat_Eth.png"
+    },
+    {
+      "id": "cat-wif-box",
+      "name": "Cat wif Box",
+      "api_symbol": "cat-wif-box",
+      "symbol": "DCAT",
+      "market_cap_rank": 5963,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102179898/thumb/GR3YvlhL_400x400_%281%29.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/102179898/large/GR3YvlhL_400x400_%281%29.jpg"
+    },
+    {
+      "id": "catwifbag",
+      "name": "catwifbag",
+      "api_symbol": "catwifbag",
+      "symbol": "BAG",
+      "market_cap_rank": 6023,
+      "thumb": "https://coin-images.coingecko.com/coins/images/36122/thumb/Safeimagekit-resized-img_%281%29.png",
+      "large": "https://coin-images.coingecko.com/coins/images/36122/large/Safeimagekit-resized-img_%281%29.png"
+    },
+    {
+      "id": "wifout-2",
+      "name": "wifout",
+      "api_symbol": "wifout-2",
+      "symbol": "WIFOUT",
+      "market_cap_rank": 6149,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102178506/thumb/wifout.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/102178506/large/wifout.jpg"
+    },
+    {
+      "id": "bonkwifhat",
+      "name": "bonkwifhat",
+      "api_symbol": "bonkwifhat",
+      "symbol": "BIF",
+      "market_cap_rank": 6355,
+      "thumb": "https://coin-images.coingecko.com/coins/images/35726/thumb/bif_logo_cmc.png",
+      "large": "https://coin-images.coingecko.com/coins/images/35726/large/bif_logo_cmc.png"
+    },
+    {
+      "id": "sheep-wif-hat",
+      "name": "Sheep Wif Hat",
+      "api_symbol": "sheep-wif-hat",
+      "symbol": "SWIF",
+      "market_cap_rank": 6744,
+      "thumb": "https://coin-images.coingecko.com/coins/images/68021/thumb/sheep.png",
+      "large": "https://coin-images.coingecko.com/coins/images/68021/large/sheep.png"
+    },
+    {
+      "id": "catwifhat-3",
+      "name": "CatWifHat",
+      "api_symbol": "catwifhat-3",
+      "symbol": "CATWIF",
+      "market_cap_rank": 7054,
+      "thumb": "https://coin-images.coingecko.com/coins/images/36709/thumb/Catwif_Logo.png",
+      "large": "https://coin-images.coingecko.com/coins/images/36709/large/Catwif_Logo.png"
+    }
+  ],
+  "rwas": [
+    {
+      "id": "knight-swift-transportation",
+      "name": "Knight-Swift Transportation",
+      "symbol": "KNX",
+      "asset_type": "stock"
+    }
+  ],
+  "exchanges": [],
+  "icos": [],
+  "categories": [],
+  "nfts": []
+}
