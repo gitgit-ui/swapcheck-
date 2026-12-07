@@ -1,0 +1,275 @@
+{
+  "key": "jup",
+  "aliases": [
+    "JUP",
+    "Jupiter",
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "jupiter-exchange-solana"
+  ],
+  "recordedAt": "2026-12-07T09:07:09.025Z",
+  "note": "Real API responses recorded 2026-12-07. Prices/pools: live Coingecko + GeckoTerminal. Holders: live Coingecko onchain top_holders. Security: live Solana RPC. Shown as DEMO DATA, never as live.",
+  "resolved": {
+    "name": "Jupiter",
+    "symbol": "JUP",
+    "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "coingeckoId": "jupiter-exchange-solana"
+  },
+  "snapshot": {
+    "name": "Jupiter",
+    "symbol": "JUP",
+    "priceUsd": 0.213434,
+    "change24h": 10.89231,
+    "change7d": -13.9537,
+    "change30d": -12.0711,
+    "marketCapUsd": 708267858,
+    "fdvUsd": 1464064198,
+    "volume24h": 55519235,
+    "circulatingSupply": 3319369204.37,
+    "totalSupply": 6861485465.182749,
+    "marketCapRank": 80,
+    "athUsd": 2,
+    "lastUpdated": "2026-12-07T09:05:56.000Z"
+  },
+  "pools": [
+    {
+      "name": "JUP / SOL",
+      "dex": "meteora",
+      "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+      "priceUsd": 0.2136357134,
+      "liquidityUsd": 1462863.7814,
+      "volume24h": 1849422.81677297,
+      "change24h": 10.24,
+      "txns24h": 2094,
+      "fdvUsd": 1465858323.70667,
+      "createdAt": "2024-03-19T03:11:43Z"
+    },
+    {
+      "name": "JUP / SOL",
+      "dex": "orca",
+      "address": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+      "priceUsd": 0.2128804085,
+      "liquidityUsd": 432259.1544,
+      "volume24h": 2469577.79714959,
+      "change24h": 10.95,
+      "txns24h": 21638,
+      "fdvUsd": 1460675810.17941,
+      "createdAt": "2026-05-01T00:00:03Z"
+    },
+    {
+      "name": "JUP / JitoSOL",
+      "dex": "meteora",
+      "address": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+      "priceUsd": 0.2115031062,
+      "liquidityUsd": 316938.2219,
+      "volume24h": 83594.3837137875,
+      "change24h": 10.03,
+      "txns24h": 663,
+      "fdvUsd": 1451225470.58691,
+      "createdAt": "2024-03-19T03:11:43Z"
+    },
+    {
+      "name": "JUP / USDC",
+      "dex": "meteora",
+      "address": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+      "priceUsd": 0.2138305652,
+      "liquidityUsd": 190910.5514,
+      "volume24h": 220183.605332272,
+      "change24h": 11.13,
+      "txns24h": 1218,
+      "fdvUsd": 1467195296.48324,
+      "createdAt": "2024-05-27T22:12:00Z"
+    },
+    {
+      "name": "JUP / SOL",
+      "dex": "meteora",
+      "address": "HdsFGjjY46twFKjqHqUyT2bnRS4XCo1HaExts5CSNprU",
+      "priceUsd": 0.2137916084,
+      "liquidityUsd": 172400.8787,
+      "volume24h": 152810.367547349,
+      "change24h": 11.05,
+      "txns24h": 1040,
+      "fdvUsd": 1466927994.96967,
+      "createdAt": "2024-04-24T11:12:00Z"
+    },
+    {
+      "name": "JUP / bSOL",
+      "dex": "meteora",
+      "address": "6cDtJkcJKFEsGDhptmgvy3XtbwyRqnW3GoGcmnwVzJ7U",
+      "priceUsd": 0.2120992397,
+      "liquidityUsd": 166871.3041,
+      "volume24h": 33582.5155009998,
+      "change24h": 6.77,
+      "txns24h": 414,
+      "fdvUsd": 1455315831.88048,
+      "createdAt": "2024-03-19T03:11:43Z"
+    },
+    {
+      "name": "JUP / USDC",
+      "dex": "meteora",
+      "address": "AUgbdzNob9S8MiVHm4Qruqz3VsZGoqtMZnSzv45juDbL",
+      "priceUsd": 0.2111616379,
+      "liquidityUsd": 82430.4251,
+      "volume24h": 2430.2274116872,
+      "change24h": 7.81,
+      "txns24h": 45,
+      "fdvUsd": 1448882490.83942,
+      "createdAt": "2024-03-19T03:11:43Z"
+    },
+    {
+      "name": "JUP / USDC",
+      "dex": "zerofi",
+      "address": "Et6HnPjetV8AzmxNAfzKJ6ax5VM82ZB7phY465Ns5iZW",
+      "priceUsd": 0.2133301458,
+      "liquidityUsd": 67826.3735,
+      "volume24h": 951019.613266956,
+      "change24h": 11.22,
+      "txns24h": 8752,
+      "fdvUsd": 1463761676.08729,
+      "createdAt": "2026-06-16T00:25:35Z"
+    },
+    {
+      "name": "JUP / USDC",
+      "dex": "orca",
+      "address": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+      "priceUsd": 0.2128054056,
+      "liquidityUsd": 47506.2655,
+      "volume24h": 130856.73468048,
+      "change24h": 11.37,
+      "txns24h": 17165,
+      "fdvUsd": 1460161178.87775,
+      "createdAt": "2026-05-01T00:00:03Z"
+    },
+    {
+      "name": "JUP / SOL 0.05%",
+      "dex": "raydium-clmm",
+      "address": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+      "priceUsd": 0.214149613,
+      "liquidityUsd": 47313.6044,
+      "volume24h": 92927.2347159626,
+      "change24h": 11.77,
+      "txns24h": 8304,
+      "fdvUsd": 1469384438.29782,
+      "createdAt": "2024-02-08T02:04:35Z"
+    },
+    {
+      "name": "JUP / PYTH 1%",
+      "dex": "raydium-clmm",
+      "address": "3v2am7LrJD3Vc3XN6b6gH8whQqXbR3u2La3N4BdCzxu3",
+      "priceUsd": 0.2141339862,
+      "liquidityUsd": 31170.9755,
+      "volume24h": 1689.8059575447,
+      "change24h": 8.64,
+      "txns24h": 379,
+      "fdvUsd": 1469277215.23811,
+      "createdAt": "2024-02-08T02:04:35Z"
+    },
+    {
+      "name": "JUP / SOL",
+      "dex": "meteora",
+      "address": "Eio6hAieGTAmKgfvbEfbnXke6o5kfEd74tqHm2Z9SFjf",
+      "priceUsd": 0.2138166402,
+      "liquidityUsd": 16708.9794,
+      "volume24h": 82002.3891652955,
+      "change24h": 11.05,
+      "txns24h": 6405,
+      "fdvUsd": 1467099750.29935,
+      "createdAt": "2026-05-01T00:00:03Z"
+    },
+    {
+      "name": "JUP / USDC",
+      "dex": "meteora",
+      "address": "BhQEFZCRnWKQ21LEt4DUby7fKynfmLVJcNjfHNqjEF61",
+      "priceUsd": 0.2137063621,
+      "liquidityUsd": 15161.1887,
+      "volume24h": 6342.702694644,
+      "change24h": 11.15,
+      "txns24h": 1561,
+      "fdvUsd": 1466343078.72869,
+      "createdAt": "2024-05-21T15:22:00Z"
+    },
+    {
+      "name": "JUP / RAY 0.25%",
+      "dex": "raydium-clmm",
+      "address": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+      "priceUsd": 0.2128430884,
+      "liquidityUsd": 14633.4969,
+      "volume24h": 33663.5119738605,
+      "change24h": 11.06,
+      "txns24h": 3232,
+      "fdvUsd": 1460419738.85896,
+      "createdAt": "2024-02-23T20:00:01Z"
+    }
+  ],
+  "totalLiquidityUsd": 3064995.2009000015,
+  "holders": {
+    "top": [
+      {
+        "address": "EXJHiMkj6NRFDfhWBMKccHNwdSpCT7tdvQeRf87yHm6T",
+        "amount": 1700000000.10888,
+        "sharePct": 24.776,
+        "label": null
+      },
+      {
+        "address": "61aq585V8cR2sZBeawJFt2NPqmN7zDi1sws4KLs5xHXV",
+        "amount": 1682700001.58308,
+        "sharePct": 24.5238,
+        "label": null
+      },
+      {
+        "address": "6tZT9AUcQn4iHMH79YZEXSy55kDLQ4VbA3PMtfLVNsFX",
+        "amount": 199897737.977069,
+        "sharePct": 2.9133,
+        "label": null
+      },
+      {
+        "address": "FVhQ3QHvXudWSdGix2sdcG47YmrmUxRhf3KCBmiKfekf",
+        "amount": 173404950.752821,
+        "sharePct": 2.5272,
+        "label": null
+      },
+      {
+        "address": "6DByueU46di4eSLW19Q5dg3oCBGL4knENTtHqVxrWA3P",
+        "amount": 159890361,
+        "sharePct": 2.3303,
+        "label": null
+      },
+      {
+        "address": "Any5gL74oUQy9Psb3goym9STaYMau4CMrTkryS37T7iz",
+        "amount": 130282971.024728,
+        "sharePct": 1.8988,
+        "label": null
+      },
+      {
+        "address": "CbU4oSFCk8SVgW23NLvb5BwctvWcZZHfxRD6HudP8gAo",
+        "amount": 126376933.041118,
+        "sharePct": 1.8418,
+        "label": null
+      },
+      {
+        "address": "CPZmKkAhD2wv1Z21EUZvdH8ZeSD13geAnSfyVBwcW8XK",
+        "amount": 103869516.852063,
+        "sharePct": 1.5138,
+        "label": null
+      },
+      {
+        "address": "6wsjaQTidXNqmPDw4st2yMtFmTk7yyBEox5SydFQeJe7",
+        "amount": 94414767.978779,
+        "sharePct": 1.376,
+        "label": null
+      },
+      {
+        "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+        "amount": 67300002,
+        "sharePct": 0.9808,
+        "label": null
+      }
+    ],
+    "top10Pct": 64.68180000000001
+  },
+  "security": {
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "supply": 6861485377.971785,
+    "decimals": 6
+  }
+}
