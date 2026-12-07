@@ -1,0 +1,233 @@
+{
+  "coins": [
+    {
+      "id": "raydium",
+      "name": "Raydium",
+      "api_symbol": "raydium",
+      "symbol": "RAY",
+      "market_cap_rank": 110,
+      "thumb": "https://coin-images.coingecko.com/coins/images/13928/thumb/PSigc4ie_400x400.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg"
+    },
+    {
+      "id": "galatasaray-fan-token",
+      "name": "Galatasaray Fan Token",
+      "api_symbol": "galatasaray-fan-token",
+      "symbol": "GAL",
+      "market_cap_rank": 1146,
+      "thumb": "https://coin-images.coingecko.com/coins/images/11585/thumb/GAL.png",
+      "large": "https://coin-images.coingecko.com/coins/images/11585/large/GAL.png"
+    },
+    {
+      "id": "the-grays-currency",
+      "name": "The Grays Currency",
+      "api_symbol": "the-grays-currency",
+      "symbol": "PTGC",
+      "market_cap_rank": 1541,
+      "thumb": "https://coin-images.coingecko.com/coins/images/32933/thumb/IMG_20251202_200650_418.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/32933/large/IMG_20251202_200650_418.jpg"
+    },
+    {
+      "id": "ufo-token-3",
+      "name": "The Grays - UFO",
+      "api_symbol": "ufo-token-3",
+      "symbol": "UFO",
+      "market_cap_rank": 2010,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102175822/thumb/06_Ufo_New_transparent_bg.png",
+      "large": "https://coin-images.coingecko.com/coins/images/102175822/large/06_Ufo_New_transparent_bg.png"
+    },
+    {
+      "id": "rayls",
+      "name": "Rayls",
+      "api_symbol": "rayls",
+      "symbol": "RLS",
+      "market_cap_rank": 2104,
+      "thumb": "https://coin-images.coingecko.com/coins/images/70091/thumb/cgrLS.png",
+      "large": "https://coin-images.coingecko.com/coins/images/70091/large/cgrLS.png"
+    },
+    {
+      "id": "raydium-cat",
+      "name": "Raydium Cat",
+      "api_symbol": "raydium-cat",
+      "symbol": "RAYCAT",
+      "market_cap_rank": 4521,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102176773/thumb/5odvlfddqijvfrzedylna2xd0fes.",
+      "large": "https://coin-images.coingecko.com/coins/images/102176773/large/5odvlfddqijvfrzedylna2xd0fes."
+    },
+    {
+      "id": "grayscale-ethereum-staking-etf-dinari-tokenized-etf",
+      "name": "Grayscale Ethereum Staking ETF (Dinari Tokenized ETF)",
+      "api_symbol": "grayscale-ethereum-staking-etf-dinari-tokenized-etf",
+      "symbol": "ETHE",
+      "market_cap_rank": 6029,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102174961/thumb/dinari-logo-green-with-margin.png",
+      "large": "https://coin-images.coingecko.com/coins/images/102174961/large/dinari-logo-green-with-margin.png"
+    },
+    {
+      "id": "gradient",
+      "name": "Gradient",
+      "api_symbol": "gradient",
+      "symbol": "GRAY",
+      "market_cap_rank": 6627,
+      "thumb": "https://coin-images.coingecko.com/coins/images/66304/thumb/photo_2025-06-04_14.56.52_%281%29_%281%29.jpeg",
+      "large": "https://coin-images.coingecko.com/coins/images/66304/large/photo_2025-06-04_14.56.52_%281%29_%281%29.jpeg"
+    },
+    {
+      "id": "grayscale-bitcoin-trust-etf-dinari-tokenized-etf",
+      "name": "Grayscale Bitcoin Trust ETF (Dinari Tokenized ETF)",
+      "api_symbol": "grayscale-bitcoin-trust-etf-dinari-tokenized-etf",
+      "symbol": "GBTC",
+      "market_cap_rank": 9140,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102174931/thumb/dinari-logo-green-with-margin.png",
+      "large": "https://coin-images.coingecko.com/coins/images/102174931/large/dinari-logo-green-with-margin.png"
+    },
+    {
+      "id": "stray",
+      "name": "Stray",
+      "api_symbol": "stray",
+      "symbol": "STRAY",
+      "market_cap_rank": 9156,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102180510/thumb/6am748acevqxwi96yn1cqju7sof6.",
+      "large": "https://coin-images.coingecko.com/coins/images/102180510/large/6am748acevqxwi96yn1cqju7sof6."
+    },
+    {
+      "id": "stray-dog",
+      "name": "Stray Dog",
+      "api_symbol": "stray-dog",
+      "symbol": "STRAYDOG",
+      "market_cap_rank": 9354,
+      "thumb": "https://coin-images.coingecko.com/coins/images/68684/thumb/StrayDog.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/68684/large/StrayDog.jpg"
+    },
+    {
+      "id": "official-ray-lewis",
+      "name": "OFFICIAL RAY LEWIS",
+      "api_symbol": "official-ray-lewis",
+      "symbol": "FIT",
+      "market_cap_rank": 10217,
+      "thumb": "https://coin-images.coingecko.com/coins/images/54005/thumb/2025-01-24_20.17.39.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/54005/large/2025-01-24_20.17.39.jpg"
+    },
+    {
+      "id": "raydium-launchpad",
+      "name": "RAYDIUM LAUNCHPAD",
+      "api_symbol": "raydium-launchpad",
+      "symbol": "RAYPAD",
+      "market_cap_rank": 12897,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102179798/thumb/z54s44h29v25snqnnybg7a6ubpal.",
+      "large": "https://coin-images.coingecko.com/coins/images/102179798/large/z54s44h29v25snqnnybg7a6ubpal."
+    },
+    {
+      "id": "the-gray-whale",
+      "name": "The Gray Whale",
+      "api_symbol": "the-gray-whale",
+      "symbol": "GRAYWHALE",
+      "market_cap_rank": 14055,
+      "thumb": "https://coin-images.coingecko.com/coins/images/71292/thumb/graywhale_logo_%281%29.jpg",
+      "large": "https://coin-images.coingecko.com/coins/images/71292/large/graywhale_logo_%281%29.jpg"
+    },
+    {
+      "id": "ray-network",
+      "name": "Ray Network",
+      "api_symbol": "ray-network",
+      "symbol": "XRAY",
+      "market_cap_rank": null,
+      "thumb": "https://coin-images.coingecko.com/coins/images/27555/thumb/download_%2810%29.png",
+      "large": "https://coin-images.coingecko.com/coins/images/27555/large/download_%2810%29.png"
+    },
+    {
+      "id": "raymond-james-financial-xstock",
+      "name": "Raymond James Financial xStock",
+      "api_symbol": "raymond-james-financial-xstock",
+      "symbol": "RJFX",
+      "market_cap_rank": null,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102176321/thumb/RJFx.png",
+      "large": "https://coin-images.coingecko.com/coins/images/102176321/large/RJFx.png"
+    },
+    {
+      "id": "acuity-brands-inc-rstock",
+      "name": "Acuity Brands Tokenized Stock (Reality)",
+      "api_symbol": "acuity-brands-inc-rstock",
+      "symbol": "RAYI",
+      "market_cap_rank": null,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102178174/thumb/finnhub_logo20260911-1-52l7ee.png",
+      "large": "https://coin-images.coingecko.com/coins/images/102178174/large/finnhub_logo20260911-1-52l7ee.png"
+    },
+    {
+      "id": "raymond-james-financial-stove-tokenized-stock",
+      "name": "Raymond James Financial (Stove Tokenized Stock)",
+      "api_symbol": "raymond-james-financial-stove-tokenized-stock",
+      "symbol": "RJFS",
+      "market_cap_rank": null,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102180014/thumb/RJFs.png",
+      "large": "https://coin-images.coingecko.com/coins/images/102180014/large/RJFs.png"
+    },
+    {
+      "id": "raymond-james-financial-inc-rstock",
+      "name": "Raymond James Financial Tokenized Stock (Reality)",
+      "api_symbol": "raymond-james-financial-inc-rstock",
+      "symbol": "RRJF",
+      "market_cap_rank": null,
+      "thumb": "https://coin-images.coingecko.com/coins/images/102177800/thumb/finnhub_logo20260911-1-97g2nz.png",
+      "large": "https://coin-images.coingecko.com/coins/images/102177800/large/finnhub_logo20260911-1-97g2nz.png"
+    }
+  ],
+  "rwas": [
+    {
+      "id": "grayscale-ethereum-staking-etf",
+      "name": "Grayscale Ethereum Staking ETF",
+      "symbol": "ETHE",
+      "asset_type": "etf"
+    },
+    {
+      "id": "grayscale-bitcoin-trust-etf",
+      "name": "Grayscale Bitcoin Trust ETF",
+      "symbol": "GBTC",
+      "asset_type": "etf"
+    },
+    {
+      "id": "raymond-james-financial",
+      "name": "Raymond James Financial",
+      "symbol": "RJF",
+      "asset_type": "stock"
+    },
+    {
+      "id": "grayscale-zcash-trust-zec",
+      "name": "Grayscale Zcash Trust (ZEC)",
+      "symbol": "ZCSH",
+      "asset_type": "etf"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": "raydium-clmm",
+      "name": "Raydium (CLMM)",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/1421/thumb/raydium.jpeg",
+      "large": "https://coin-images.coingecko.com/markets/images/1421/large/raydium.jpeg"
+    },
+    {
+      "id": "raydium2",
+      "name": "Raydium",
+      "market_type": "spot",
+      "thumb": "https://coin-images.coingecko.com/markets/images/649/thumb/raydium.jpeg",
+      "large": "https://coin-images.coingecko.com/markets/images/649/large/raydium.jpeg"
+    }
+  ],
+  "icos": [],
+  "categories": [],
+  "nfts": [
+    {
+      "id": "gray-boys",
+      "name": "Gray Boys",
+      "symbol": "GRAY",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/2802/thumb/gray-boys.png"
+    },
+    {
+      "id": "rareapepeyachtclub",
+      "name": "Rare Apepe YC",
+      "symbol": "RAYC",
+      "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1296/thumb/unnamed.jpg"
+    }
+  ]
+}
