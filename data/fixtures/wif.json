@@ -1,0 +1,167 @@
+{
+  "key": "wif",
+  "aliases": [
+    "WIF",
+    "dogwifhat",
+    "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "dogwifcoin"
+  ],
+  "recordedAt": "2026-12-07T09:07:54.067Z",
+  "note": "Real API responses recorded 2026-12-07. Prices/pools: live Coingecko + GeckoTerminal. Holders: live Coingecko onchain top_holders. Security: live Solana RPC. Shown as DEMO DATA, never as live.",
+  "resolved": {
+    "name": "dogwifhat",
+    "symbol": "WIF",
+    "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "coingeckoId": "dogwifcoin"
+  },
+  "snapshot": {
+    "name": "dogwifhat",
+    "symbol": "WIF",
+    "priceUsd": 0.126568,
+    "change24h": 4.79994,
+    "change7d": -7.7076,
+    "change30d": -22.0542,
+    "marketCapUsd": 126432097,
+    "fdvUsd": 126432097,
+    "volume24h": 37650210,
+    "circulatingSupply": 998926392,
+    "totalSupply": 998926392,
+    "marketCapRank": 189,
+    "athUsd": 4.83,
+    "lastUpdated": "2026-12-07T09:06:57.000Z"
+  },
+  "pools": [
+    {
+      "name": "$WIF / SOL",
+      "dex": "raydium",
+      "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+      "priceUsd": 0.1263287641,
+      "liquidityUsd": 3570982.1449,
+      "volume24h": 645229.551372289,
+      "change24h": 4.89,
+      "txns24h": 7262,
+      "fdvUsd": 126181748.37245,
+      "createdAt": "2023-11-20T20:10:04Z"
+    },
+    {
+      "name": "$WIF / SOL",
+      "dex": "orca",
+      "address": "D6NdKrKNQPmRZCCnG1GqXtF7MMoHB7qR6GU5TkG59Qz1",
+      "priceUsd": 0.1267043263,
+      "liquidityUsd": 90613.805,
+      "volume24h": 246536.582125445,
+      "change24h": 5.21,
+      "txns24h": 17988,
+      "fdvUsd": 126556873.510072,
+      "createdAt": "2026-05-01T00:00:06Z"
+    },
+    {
+      "name": "$WIF / SOL",
+      "dex": "orca",
+      "address": "6qgyDW4fHvpTAmfNZvPAuETEbVwRKFVAuuHfNzvEmPkY",
+      "priceUsd": 0.1258690197,
+      "liquidityUsd": 11548.9426,
+      "volume24h": 575.4379139271,
+      "change24h": 4.44,
+      "txns24h": 217,
+      "fdvUsd": 125722539.002282,
+      "createdAt": "2023-12-11T23:23:03Z"
+    },
+    {
+      "name": "$WIF / USDC",
+      "dex": "orca",
+      "address": "CN8M75cH57DuZNzW5wSUpTXtMrSfXBFScJoQxVCgAXes",
+      "priceUsd": 0.1271530824,
+      "liquidityUsd": 7047.6401,
+      "volume24h": 1248.7106924239,
+      "change24h": 5.55,
+      "txns24h": 1209,
+      "fdvUsd": 127005107.367929,
+      "createdAt": "2023-12-10T19:43:03Z"
+    },
+    {
+      "name": "$WIF / SOL 1%",
+      "dex": "raydium-clmm",
+      "address": "4mMDQ5kG9fFrBSQeedErsUoTBhY5KKnsKWGvenXRTwSy",
+      "priceUsd": 0.1253446375,
+      "liquidityUsd": 2662.5079,
+      "volume24h": 3216.563862387,
+      "change24h": 3.96,
+      "txns24h": 293,
+      "fdvUsd": 125198767.054676,
+      "createdAt": "2024-02-08T02:04:35Z"
+    }
+  ],
+  "totalLiquidityUsd": 3682855.0405000006,
+  "holders": {
+    "top": [
+      {
+        "address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+        "amount": 175887378.238713,
+        "sharePct": 17.6092,
+        "label": null
+      },
+      {
+        "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "amount": 109101533.702538,
+        "sharePct": 10.9229,
+        "label": "Wallet 3"
+      },
+      {
+        "address": "CMivUnnbDHxLq9ChV1bSuiQE5ycZf6JVvFFDePMHhHYK",
+        "amount": 40000013.141598,
+        "sharePct": 4.0047,
+        "label": null
+      },
+      {
+        "address": "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+        "amount": 23309832.957761,
+        "sharePct": 2.3337,
+        "label": null
+      },
+      {
+        "address": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+        "amount": 22892408.322169,
+        "sharePct": 2.2919,
+        "label": null
+      },
+      {
+        "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+        "amount": 17049135.538647,
+        "sharePct": 1.7069,
+        "label": null
+      },
+      {
+        "address": "EFE3j1pcSP1paUzA86zW7989ZjsFP2J7ginyUqo4ewqR",
+        "amount": 16482513.877564,
+        "sharePct": 1.6502,
+        "label": null
+      },
+      {
+        "address": "DCCkmmxPBS7MydoLZpNwr9NuxEdRr2UFkqr8sh9KT131",
+        "amount": 15795373.866697,
+        "sharePct": 1.5814,
+        "label": null
+      },
+      {
+        "address": "3LzmBquLMap6ak2ofyeDbH99VhJ84k336RJzkLBwq3b1",
+        "amount": 14571712.150927,
+        "sharePct": 1.4589,
+        "label": null
+      },
+      {
+        "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+        "amount": 14116901.329548,
+        "sharePct": 1.4133,
+        "label": "LP"
+      }
+    ],
+    "top10Pct": 44.973099999999995
+  },
+  "security": {
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "supply": 998836245.026245,
+    "decimals": 6
+  }
+}
