@@ -1,0 +1,91 @@
+{
+  "data": {
+    "id": "solana_So11111111111111111111111111111111111111112",
+    "type": "top_holder",
+    "attributes": {
+      "last_updated_at": "2026-12-07T08:55:34.178Z",
+      "holders": [
+        {
+          "rank": 1,
+          "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+          "label": "LP",
+          "amount": "4203669.726963065",
+          "percentage": "30.4022",
+          "value": "257321268.13"
+        },
+        {
+          "rank": 2,
+          "address": "AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49",
+          "label": null,
+          "amount": "1283484.60785056",
+          "percentage": "9.2825",
+          "value": "78566564.07"
+        },
+        {
+          "rank": 3,
+          "address": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+          "label": null,
+          "amount": "504030.289902457",
+          "percentage": "3.6453",
+          "value": "30853449.91"
+        },
+        {
+          "rank": 4,
+          "address": "GugU1tP7doLeTw9hQP51xRJyS8Da1fWxuiy2rVrnMD2m",
+          "label": null,
+          "amount": "466768.55907626",
+          "percentage": "3.3758",
+          "value": "28572529.56"
+        },
+        {
+          "rank": 5,
+          "address": "9DrvZvyWh1HuAoZxvYWMvkf2XCzryCpGgHqrMjyDWpmo",
+          "label": null,
+          "amount": "448235.964377764",
+          "percentage": "3.2418",
+          "value": "27438084.88"
+        },
+        {
+          "rank": 6,
+          "address": "7s1da8DduuBFqGra5bJBjpnvL5E9mGzCuMk1Qkh4or2Z",
+          "label": null,
+          "amount": "350288.455704309",
+          "percentage": "2.5334",
+          "value": "21442376.66"
+        },
+        {
+          "rank": 7,
+          "address": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
+          "label": null,
+          "amount": "282544.00980461",
+          "percentage": "2.0434",
+          "value": "17295503.13"
+        },
+        {
+          "rank": 8,
+          "address": "8qbsG9r3iHAVe5bJWaLqfhEYV3PZi3zqyJBdcgKTndTe",
+          "label": null,
+          "amount": "275067.578269203",
+          "percentage": "1.9894",
+          "value": "16837844.71"
+        },
+        {
+          "rank": 9,
+          "address": "FERjPVNEa7Udq8CEv68h6tPL46Tq7ieE49HrE2wea3XT",
+          "label": null,
+          "amount": "243021.186767598",
+          "percentage": "1.7576",
+          "value": "14876173.44"
+        },
+        {
+          "rank": 10,
+          "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+          "label": "LP",
+          "amount": "184544.183430953",
+          "percentage": "1.3347",
+          "value": "11296592.36"
+        }
+      ]
+    }
+  }
+}
