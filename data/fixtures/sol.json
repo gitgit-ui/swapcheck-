@@ -1,0 +1,155 @@
+{
+  "key": "sol",
+  "aliases": [
+    "SOL",
+    "Solana",
+    "So11111111111111111111111111111111111111112",
+    "solana"
+  ],
+  "recordedAt": "2026-12-07T09:07:07.361Z",
+  "note": "Real API responses recorded 2026-12-07. Prices/pools: live Coingecko + GeckoTerminal. Holders: live Coingecko onchain top_holders. Security: live Solana RPC. Shown as DEMO DATA, never as live.",
+  "resolved": {
+    "name": "Solana",
+    "symbol": "SOL",
+    "address": "So11111111111111111111111111111111111111112",
+    "coingeckoId": "solana"
+  },
+  "snapshot": {
+    "name": "Solana",
+    "symbol": "SOL",
+    "priceUsd": 62.61,
+    "change24h": 6.05957,
+    "change7d": -12.5256,
+    "change30d": -30.4498,
+    "marketCapUsd": 37182794118,
+    "fdvUsd": 40005516497,
+    "volume24h": 4316634022,
+    "circulatingSupply": 593756514.6035094,
+    "totalSupply": 638831389.713129,
+    "marketCapRank": 7,
+    "athUsd": 293.31,
+    "lastUpdated": "2026-12-07T09:05:56.000Z"
+  },
+  "pools": [
+    {
+      "name": "SOL / USDC",
+      "dex": "orca",
+      "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "priceUsd": 62.475,
+      "liquidityUsd": 14732945.9824,
+      "volume24h": 70409438.9275521,
+      "change24h": 5.97,
+      "txns24h": 87215,
+      "fdvUsd": 863833306.27709,
+      "createdAt": "2026-05-01T00:00:06Z"
+    },
+    {
+      "name": "SOL / USDC",
+      "dex": "raydium",
+      "address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+      "priceUsd": 62.4757515989,
+      "liquidityUsd": 9910553.2974,
+      "volume24h": 2430363.24879373,
+      "change24h": 6.5,
+      "txns24h": 38334,
+      "fdvUsd": 863843698.532597,
+      "createdAt": "2026-05-01T00:00:00Z"
+    },
+    {
+      "name": "SOL / USDC",
+      "dex": "raydium-clmm",
+      "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+      "priceUsd": 62.7898572461,
+      "liquidityUsd": 4895236.9089,
+      "volume24h": 19468832.4704531,
+      "change24h": 7.04,
+      "txns24h": 66876,
+      "fdvUsd": 868186794.486836,
+      "createdAt": "2026-05-01T00:00:00Z"
+    },
+    {
+      "name": "SOL / USDC",
+      "dex": "meteora",
+      "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+      "priceUsd": 62.6732549026,
+      "liquidityUsd": 3601129.1697,
+      "volume24h": 20778030.5185145,
+      "change24h": 6.48,
+      "txns24h": 19140,
+      "fdvUsd": 866574549.78247,
+      "createdAt": "2026-05-01T00:00:06Z"
+    }
+  ],
+  "totalLiquidityUsd": 33139865.3584,
+  "holders": {
+    "top": [
+      {
+        "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+        "amount": 4203669.726963065,
+        "sharePct": 30.4022,
+        "label": "LP"
+      },
+      {
+        "address": "AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49",
+        "amount": 1283484.60785056,
+        "sharePct": 9.2825,
+        "label": null
+      },
+      {
+        "address": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL",
+        "amount": 504030.289902457,
+        "sharePct": 3.6453,
+        "label": null
+      },
+      {
+        "address": "GugU1tP7doLeTw9hQP51xRJyS8Da1fWxuiy2rVrnMD2m",
+        "amount": 466768.55907626,
+        "sharePct": 3.3758,
+        "label": null
+      },
+      {
+        "address": "9DrvZvyWh1HuAoZxvYWMvkf2XCzryCpGgHqrMjyDWpmo",
+        "amount": 448235.964377764,
+        "sharePct": 3.2418,
+        "label": null
+      },
+      {
+        "address": "7s1da8DduuBFqGra5bJBjpnvL5E9mGzCuMk1Qkh4or2Z",
+        "amount": 350288.455704309,
+        "sharePct": 2.5334,
+        "label": null
+      },
+      {
+        "address": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
+        "amount": 282544.00980461,
+        "sharePct": 2.0434,
+        "label": null
+      },
+      {
+        "address": "8qbsG9r3iHAVe5bJWaLqfhEYV3PZi3zqyJBdcgKTndTe",
+        "amount": 275067.578269203,
+        "sharePct": 1.9894,
+        "label": null
+      },
+      {
+        "address": "FERjPVNEa7Udq8CEv68h6tPL46Tq7ieE49HrE2wea3XT",
+        "amount": 243021.186767598,
+        "sharePct": 1.7576,
+        "label": null
+      },
+      {
+        "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+        "amount": 184544.183430953,
+        "sharePct": 1.3347,
+        "label": "LP"
+      }
+    ],
+    "top10Pct": 59.6061
+  },
+  "security": {
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "supply": null,
+    "decimals": 9
+  }
+}
