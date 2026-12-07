@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SwapCheck — Is it safe to swap into this token?</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #eef1f6; color: #0f172a;
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 28px 16px 48px; }
+  header { text-align: center; margin-bottom: 20px; }
+  h1 { margin: 0; font-size: 34px; letter-spacing: -0.5px; }
+  h1 span { color: #4f46e5; }
+  .tagline { margin: 6px 0 0; color: #475569; font-size: 18px; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px; box-shadow: 0 2px 10px rgba(15,23,42,.05); }
+  .search { display: flex; gap: 10px; }
+  input[type="text"] {
+    flex: 1; min-width: 0; padding: 13px 14px; font-size: 17px;
+    border: 2px solid #c7d2fe; border-radius: 12px; outline: none; color: #0f172a;
+  }
+  input[type="text"]:focus { border-color: #4f46e5; box-shadow: 0 0 0 3px #e0e7ff; }
+  button.check-btn {
+    padding: 13px 22px; font-size: 17px; font-weight: 700; color: #fff;
+    background: #4f46e5; border: none; border-radius: 12px; cursor: pointer; white-space: nowrap;
+  }
+  button.check-btn:hover { background: #4338ca; }
+  button.check-btn:disabled { background: #94a3b8; cursor: wait; }
+  .examples { margin-top: 12px; color: #64748b; font-size: 15px; }
+  .examples button {
+    margin: 2px 4px 2px 0; padding: 6px 12px; font-size: 15px; font-weight: 600;
+    color: #3730a3; background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 999px; cursor: pointer;
+  }
+  .examples button:hover { background: #e0e7ff; }
+  .how { margin-top: 12px; color: #64748b; font-size: 15px; }
+  #status { margin-top: 14px; color: #475569; }
+  #status.error { color: #b91c1c; background: #fef2f2; border: 1px solid #fecaca; border-radius: 12px; padding: 12px 14px; }
+  #result { margin-top: 18px; }
+  /* --- result fragment --- */
+  .verdict { display: flex; gap: 16px; align-items: flex-start; border: 2px solid; border-radius: 16px; padding: 18px; }
+  .verdict-badge {
+    flex: none; width: 56px; height: 56px; border-radius: 50%; color: #fff;
+    font-size: 30px; font-weight: 800; display: flex; align-items: center; justify-content: center;
+  }
+  .verdict-word { font-size: 30px; font-weight: 800; letter-spacing: 0.5px; line-height: 1.1; }
+  .verdict-reason { margin-top: 4px; font-size: 17px; }
+  .verdict-name { margin-top: 6px; color: #475569; font-size: 15px; }
+  .muted { color: #64748b; }
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
+  .tile { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px; text-align: center; }
+  .tile-label { color: #64748b; font-size: 13px; }
+  .tile-value { font-size: 19px; font-weight: 700; margin: 2px 0 4px; overflow-wrap: anywhere; }
+  .tile-source { font-size: 12px; }
+  .tag { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.4px; }
+  .tag-live { color: #047857; background: #d1fae5; }
+  .tag-demo { color: #92400e; background: #fef3c7; }
+  .tag-na { color: #475569; background: #e2e8f0; }
+  h2 { font-size: 20px; margin: 22px 0 10px; }
+  .check { display: flex; gap: 12px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px; margin-bottom: 10px; }
+  .check-mark {
+    flex: none; width: 30px; height: 30px; border-radius: 50%;
+    font-size: 17px; font-weight: 800; display: flex; align-items: center; justify-content: center;
+  }
+  .check-head { font-size: 16px; }
+  .check-word { font-size: 14px; font-weight: 700; }
+  .check-plain { color: #64748b; font-size: 14px; }
+  .check-line { margin-top: 4px; }
+  .check-detail { margin-top: 4px; color: #475569; font-size: 14px; overflow-wrap: anywhere; }
+  .mode-line { color: #64748b; font-size: 14px; }
+  details.guide { margin-top: 18px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px; }
+  details.guide summary { cursor: pointer; font-weight: 700; font-size: 16px; }
+  details.guide ol { margin: 10px 0 4px; padding-left: 20px; }
+  details.guide li { margin-bottom: 6px; }
+  footer { margin-top: 24px; text-align: center; color: #94a3b8; font-size: 13px; }
+  footer a { color: #64748b; }
+  @media (max-width: 560px) {
+    .tiles { grid-template-columns: repeat(2, 1fr); }
+    .search { flex-direction: column; }
+    button.check-btn { width: 100%; }
+    h1 { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Swap<span>Check</span></h1>
+    <p class="tagline">Before you swap, check. Six plain-language checks, one clear verdict.</p>
+  </header>
+
+  <div class="card">
+    <div class="search">
+      <input id="input" type="text" placeholder="Paste a Solana token address or ticker (e.g. SOL)" aria-label="Token address or ticker" autocomplete="off" spellcheck="false">
+      <button class="check-btn" id="go" type="button">Check</button>
+    </div>
+    <div class="examples">Try one:
+      <button type="button" data-token="SOL">SOL</button>
+      <button type="button" data-token="JUP">JUP</button>
+      <button type="button" data-token="FEPE">FEPE</button>
+      <button type="button" data-token="WIF">WIF</button>
+    </div>
+    <p class="how">Paste an address or a ticker → 6 checks → a verdict. No wallet needed. Nothing is traded, nothing is bought.</p>
+  </div>
+
+  <div id="status" aria-live="polite"></div>
+  <div id="result" aria-live="polite"></div>
+
+  <details class="guide">
+    <summary>New here? How to read this check in 10 seconds</summary>
+    <ol>
+      <li><strong>Green (SAFE)</strong> — the basic checks look fine. It is not a guarantee, but nothing here says "stay away".</li>
+      <li><strong>Amber (CAUTION)</strong> — something needs care. Only use money you can afford to lose, and a small amount.</li>
+      <li><strong>Red (AVOID)</strong> — two or more red flags. Do not swap into it.</li>
+      <li><strong>DEMO DATA</strong> means the numbers come from real data recorded on 7 Dec 2026, not from a live call. <strong>LIVE</strong> means just fetched.</li>
+    </ol>
+  </details>
+
+  <footer>
+    Market data: <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Coingecko API</a> ·
+    Onchain data: GeckoTerminal (Coingecko) · Mint data: Solana RPC<br>
+    SwapCheck is a checker, not financial advice. It never trades, holds funds, or asks for a wallet.
+  </footer>
+</div>
+<script>
+  const input = document.getElementById('input');
+  const go = document.getElementById('go');
+  const status = document.getElementById('status');
+  const result = document.getElementById('result');
+
+  async function runCheck(token) {
+    const q = (token || input.value || '').trim();
+    if (!q) { status.textContent = 'Type a ticker like SOL, or paste a Solana address.'; status.className = 'error'; return; }
+    go.disabled = true;
+    status.className = '';
+    status.textContent = 'Checking ' + q + '…';
+    result.innerHTML = '';
+    try {
+      const res = await fetch('/api/check?input=' + encodeURIComponent(q) + '&format=html');
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}));
+        throw new Error(data.error || ('Check failed (HTTP ' + res.status + ')'));
+      }
+      result.innerHTML = await res.text();
+      status.textContent = '';
+      result.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } catch (e) {
+      status.className = 'error';
+      status.textContent = e.message + ' — check the spelling, or try SOL, JUP, FEPE or WIF.';
+    } finally {
+      go.disabled = false;
+    }
+  }
+
+  go.addEventListener('click', () => runCheck());
+  input.addEventListener('keydown', (e) => { if (e.key === 'Enter') runCheck(); });
+  document.querySelectorAll('.examples button').forEach((b) => {
+    b.addEventListener('click', () => { input.value = b.dataset.token; runCheck(b.dataset.token); });
+  });
+  const preset = new URLSearchParams(location.search).get('input');
+  if (preset) { input.value = preset; runCheck(preset); }
+</script>
+</body>
+</html>
