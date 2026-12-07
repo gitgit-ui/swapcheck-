@@ -1,0 +1,103 @@
+{
+  "key": "fepe",
+  "aliases": [
+    "FEPE",
+    "Pump Quantum Fepe",
+    "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump"
+  ],
+  "recordedAt": "2026-12-07T09:08:38.010Z",
+  "note": "Real API responses recorded 2026-12-07. Prices/pools: live Coingecko + GeckoTerminal. Holders: live Coingecko onchain top_holders. Security: live Solana RPC. Shown as DEMO DATA, never as live.",
+  "resolved": {
+    "name": "Pump Quantum Fepe",
+    "symbol": "FEPE",
+    "address": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+    "coingeckoId": null
+  },
+  "snapshot": null,
+  "pools": [
+    {
+      "name": "FEPE / SOL",
+      "dex": "pumpswap",
+      "address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+      "priceUsd": 0.00002541504607,
+      "liquidityUsd": 10080.5521,
+      "volume24h": 124306.495995551,
+      "change24h": -88.44,
+      "txns24h": 3599,
+      "fdvUsd": 25415.04607,
+      "createdAt": "2026-12-04T17:17:35Z"
+    }
+  ],
+  "totalLiquidityUsd": 10080.5521,
+  "holders": {
+    "top": [
+      {
+        "address": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+        "amount": 219089125.478023,
+        "sharePct": 21.9089,
+        "label": "LP"
+      },
+      {
+        "address": "FEWScwpkoWQwLyiavDWd3wJCZFb6Dx9EUZCqvZsK7sea",
+        "amount": 56083984.174917,
+        "sharePct": 5.6084,
+        "label": null
+      },
+      {
+        "address": "mP4tnNkwAtRLpSZG5CqcH3CVPJHgVw7XH3j6YRyayQP",
+        "amount": 34672853.630467,
+        "sharePct": 3.4673,
+        "label": null
+      },
+      {
+        "address": "BM9CcyErJcu2mjrFvUsRRrD3snGeHDDVirJLvL6EjvMN",
+        "amount": 27606623.540934,
+        "sharePct": 2.7607,
+        "label": null
+      },
+      {
+        "address": "HBT7fsj3QxtF56p7Rgxqdz5XtZbgmo9TtJBPhC1LwEvy",
+        "amount": 27101089.249038,
+        "sharePct": 2.7101,
+        "label": null
+      },
+      {
+        "address": "52pskvWzKWtGz1nemHHbFLfGPiFrw6GWGm5BfRSD5CJ3",
+        "amount": 18017288.42526,
+        "sharePct": 1.8017,
+        "label": null
+      },
+      {
+        "address": "Hxq24Aancs3c5mFo3dkrRQC2dNHCHuNksEVqNzT1A1Qk",
+        "amount": 12063402.581485,
+        "sharePct": 1.2063,
+        "label": null
+      },
+      {
+        "address": "EyjaajvTyS2TEaqSmHpQfTCGmmrVa4wL6Zk4kHd2MRuz",
+        "amount": 11660677.334045,
+        "sharePct": 1.1661,
+        "label": null
+      },
+      {
+        "address": "EM6keTGtt3xM3aHHQdFQ5Hi4b5VeUVCCs1kxJe5Uyrkx",
+        "amount": 11467909.121884,
+        "sharePct": 1.1468,
+        "label": null
+      },
+      {
+        "address": "AMRRmW6h34XNq7GggLMuor5f4GFSX5e7QVnXckh5JJ7m",
+        "amount": 9834088.934577,
+        "sharePct": 0.9834,
+        "label": null
+      }
+    ],
+    "top10Pct": 42.759699999999995
+  },
+  "security": {
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "supply": 941550631.138905,
+    "decimals": 6
+  }
+}
