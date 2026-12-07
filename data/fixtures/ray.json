@@ -1,0 +1,251 @@
+{
+  "key": "ray",
+  "aliases": [
+    "RAY",
+    "Raydium",
+    "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+    "raydium"
+  ],
+  "recordedAt": "2026-12-07T09:07:09.770Z",
+  "note": "Real API responses recorded 2026-12-07. Prices/pools: live Coingecko + GeckoTerminal. Holders: live Coingecko onchain top_holders. Security: live Solana RPC. Shown as DEMO DATA, never as live.",
+  "resolved": {
+    "name": "Raydium",
+    "symbol": "RAY",
+    "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+    "coingeckoId": "raydium"
+  },
+  "snapshot": {
+    "name": "Raydium",
+    "symbol": "RAY",
+    "priceUsd": 1.25,
+    "change24h": 13.62023,
+    "change7d": -4.774,
+    "change30d": -30.0009,
+    "marketCapUsd": 337017253,
+    "fdvUsd": 692847929,
+    "volume24h": 44679779,
+    "circulatingSupply": 269963496.376178,
+    "totalSupply": 554997251.661875,
+    "marketCapRank": 110,
+    "athUsd": 16.83,
+    "lastUpdated": "2026-12-07T09:05:56.000Z"
+  },
+  "pools": [
+    {
+      "name": "RAY / USDC",
+      "dex": "raydium",
+      "address": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
+      "priceUsd": 1.2481186269,
+      "liquidityUsd": 5476474.2339,
+      "volume24h": 1367685.17260054,
+      "change24h": 13.77,
+      "txns24h": 6873,
+      "fdvUsd": 692702407.677493,
+      "createdAt": "2026-05-01T00:00:01Z"
+    },
+    {
+      "name": "RAY / SOL",
+      "dex": "raydium",
+      "address": "AVs9TA4nWDzfPJE9gGVNJMVhcQy3V9PGazuz33BfG2RA",
+      "priceUsd": 1.2441313774,
+      "liquidityUsd": 3206081.6757,
+      "volume24h": 626193.607113673,
+      "change24h": 13.3,
+      "txns24h": 4097,
+      "fdvUsd": 690489495.163303,
+      "createdAt": "2026-05-01T00:00:11Z"
+    },
+    {
+      "name": "RAY / USDT",
+      "dex": "raydium",
+      "address": "DVa7Qmb5ct9RCpaU7UTpSaf3GVMYz17vNVU67XpdCRut",
+      "priceUsd": 1.246623589,
+      "liquidityUsd": 1341158.8705,
+      "volume24h": 339511.520257616,
+      "change24h": 13.56,
+      "txns24h": 4791,
+      "fdvUsd": 691872665.751863,
+      "createdAt": "2026-05-01T00:00:18Z"
+    },
+    {
+      "name": "RAY / SOL 0.05%",
+      "dex": "raydium-clmm",
+      "address": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+      "priceUsd": 1.2523161462,
+      "liquidityUsd": 1210450.4085,
+      "volume24h": 4942264.51069397,
+      "change24h": 14.25,
+      "txns24h": 66219,
+      "fdvUsd": 695032019.352791,
+      "createdAt": "2026-05-01T00:00:00Z"
+    },
+    {
+      "name": "RAY / SOL 0.25%",
+      "dex": "raydium-clmm",
+      "address": "Enfoa5Xdtirwa46xxa5LUVcQWe7EUb2pGzTjfvU7EBS1",
+      "priceUsd": 1.2440640909,
+      "liquidityUsd": 340788.3342,
+      "volume24h": 78247.7970457133,
+      "change24h": 13.32,
+      "txns24h": 2319,
+      "fdvUsd": 690452151.340729,
+      "createdAt": "2026-05-01T00:01:59Z"
+    },
+    {
+      "name": "RAY / ETH",
+      "dex": "raydium",
+      "address": "8iQFhWyceGREsWnLM8NkG9GC8DvZunGZyMzuyUScgkMK",
+      "priceUsd": 1.2485937781,
+      "liquidityUsd": 284825.453,
+      "volume24h": 4306.4995963021,
+      "change24h": 12.12,
+      "txns24h": 2348,
+      "fdvUsd": 692966115.287617,
+      "createdAt": "2026-05-01T00:00:29Z"
+    },
+    {
+      "name": "RAY / USDC 0.25%",
+      "dex": "raydium-clmm",
+      "address": "61R1ndXxvsWXXkWSyNkCxnzwd3zUNB8Q2ibmkiLPC8ht",
+      "priceUsd": 1.2478745608,
+      "liquidityUsd": 151403.8415,
+      "volume24h": 34592.4355177698,
+      "change24h": 13.47,
+      "txns24h": 3620,
+      "fdvUsd": 692566951.662769,
+      "createdAt": "2024-02-08T02:04:35Z"
+    },
+    {
+      "name": "RAY / SOL",
+      "dex": "orca",
+      "address": "D3C5H4YU7rjhK7ePrGtK1Bhde4tfeiTr98axdZnA7tet",
+      "priceUsd": 1.2545789258,
+      "liquidityUsd": 61399.1217,
+      "volume24h": 58209.7141877264,
+      "change24h": 14.26,
+      "txns24h": 1196,
+      "fdvUsd": 696287855.811907,
+      "createdAt": "2026-05-01T00:02:01Z"
+    },
+    {
+      "name": "RAY / SRM",
+      "dex": "raydium",
+      "address": "GaqgfieVmnmY4ZsZHHA6L5RSVzCGL3sKx4UgHBaYNy8m",
+      "priceUsd": 1.2556056498,
+      "liquidityUsd": 45063.4731,
+      "volume24h": 3773.4728106763,
+      "change24h": 13.32,
+      "txns24h": 1209,
+      "fdvUsd": 696857684.810123,
+      "createdAt": "2026-05-01T00:04:53Z"
+    },
+    {
+      "name": "RAY / USDT 0.25%",
+      "dex": "raydium-clmm",
+      "address": "HS245zT4sjkzrhzqiNDr1WWpqbd9FDisiU61sUsf8MnV",
+      "priceUsd": 1.2499735976,
+      "liquidityUsd": 38264.4534,
+      "volume24h": 10502.5371201682,
+      "change24h": 13.54,
+      "txns24h": 3385,
+      "fdvUsd": 693731911.317906,
+      "createdAt": "2024-02-08T02:04:35Z"
+    },
+    {
+      "name": "RAY / Coinomi",
+      "dex": "orca",
+      "address": "7AN2ALHQKs8sNFHDbHPrq2muWokWZhgG7SMVR5p37xTy",
+      "priceUsd": 1.2511288956,
+      "liquidityUsd": 36069.4501,
+      "volume24h": 1688.2479431722,
+      "change24h": 10.74,
+      "txns24h": 681,
+      "fdvUsd": 694373098.532757,
+      "createdAt": "2026-05-01T00:00:42Z"
+    },
+    {
+      "name": "RAY / USDC",
+      "dex": "raydium-clmm",
+      "address": "7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H",
+      "priceUsd": 1.2524473997,
+      "liquidityUsd": 9055.727,
+      "volume24h": 59805.2807324101,
+      "change24h": 14.24,
+      "txns24h": 14368,
+      "fdvUsd": 695104864.684562,
+      "createdAt": "2026-11-10T19:08:42Z"
+    }
+  ],
+  "totalLiquidityUsd": 12201035.042599998,
+  "holders": {
+    "top": [
+      {
+        "address": "8pFhUqCU7Fkxfg2DLytRDf7a9oK4XGtN92PrYwtVQc6G",
+        "amount": 282662120.307711,
+        "sharePct": 50.9304,
+        "label": null
+      },
+      {
+        "address": "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz",
+        "amount": 89170279.648901,
+        "sharePct": 16.0668,
+        "label": null
+      },
+      {
+        "address": "4qD717qKoj3Sm8YfHMSR7tSKjWn5An817nArA6nGdcUR",
+        "amount": 45161967.470715,
+        "sharePct": 8.1373,
+        "label": null
+      },
+      {
+        "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "amount": 16000000,
+        "sharePct": 2.8829,
+        "label": "Wallet 3"
+      },
+      {
+        "address": "GThUX1Atko4tqhN2NaiTazWSeFWMuiUvfFnyJyUghFMJ",
+        "amount": 8866976.406798,
+        "sharePct": 1.5977,
+        "label": null
+      },
+      {
+        "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+        "amount": 4451040.961646,
+        "sharePct": 0.802,
+        "label": null
+      },
+      {
+        "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+        "amount": 4293029.856669,
+        "sharePct": 0.7735,
+        "label": "LP"
+      },
+      {
+        "address": "1x1TSxjBcj4H6Qt9iWMfMrSX2DRqFEcJvAHk6P28dwU",
+        "amount": 3435805.101195,
+        "sharePct": 0.6191,
+        "label": null
+      },
+      {
+        "address": "EFE3j1pcSP1paUzA86zW7989ZjsFP2J7ginyUqo4ewqR",
+        "amount": 2873376.437753,
+        "sharePct": 0.5177,
+        "label": null
+      },
+      {
+        "address": "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+        "amount": 2796243.532835,
+        "sharePct": 0.5038,
+        "label": null
+      }
+    ],
+    "top10Pct": 82.83120000000001
+  },
+  "security": {
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "supply": 554997251.661875,
+    "decimals": 6
+  }
+}
